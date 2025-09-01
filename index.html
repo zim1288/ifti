@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Login — Web Application Online Exam</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="header">Web Application Online Exam</div>
+    <div class="container">
+      <h2 class="center">Login</h2>
+      <form class="form-grid" action="login.php" method="POST">
+        <label for="student_id">Student ID :</label>
+        <input type="text" id="student_id" name="student_id" required />
+
+        <label for="name">Name :</label>
+        <input type="text" id="name" name="name" required />
+
+        <div></div>
+        <button class="btn" type="submit">Login</button>
+      </form>
+      <div class="footer-links">
+        New here? <a class="inline" href="register.html">Create an account</a>
+      </div>
+    </div>
+  </body>
+</html>

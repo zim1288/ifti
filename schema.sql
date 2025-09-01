@@ -1,0 +1,22 @@
+CREATE DATABASE IF NOT EXISTS exam_system CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+USE exam_system;
+
+-- Students table (register/login)
+CREATE TABLE IF NOT EXISTS students (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  student_id VARCHAR(50) NOT NULL UNIQUE,
+  name VARCHAR(100) NOT NULL,
+  created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
+-- Results history
+CREATE TABLE IF NOT EXISTS results (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  student_id VARCHAR(50) NOT NULL,
+  name VARCHAR(100) NOT NULL,
+  score INT NOT NULL,
+  total INT NOT NULL,
+  percent DECIMAL(5,2) NOT NULL,
+  taken_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+  INDEX (student_id)
+);
